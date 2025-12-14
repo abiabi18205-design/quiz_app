@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- LOGIN PAGE -->
+<div class="container" id="loginPage">
+<h2>Login</h2>
+<input type="text" id="username" placeholder="Email Address">
+<input type="password" id="password" placeholder="Password">
+<p id="loginError" class="error"></p>
+<button onclick="login()">Login</button>
+</div>
+
+
+<!-- QUIZ PAGE -->
+<div class="container hide" id="quizPage">
+<h2>Quiz</h2>
+<p id="questionText"></p>
+<div class="options" id="optionsBox"></div>
+<div class="bottom-btns">
+<button onclick="prevQuestion()">Back</button>
+<button onclick="nextQuestion()">Next</button>
+</div>
+</div>
+
+
+<!-- REVIEW PAGE -->
+<div class="container hide" id="reviewPage">
+<h2>Review Answers</h2>
+<div id="reviewList"></div>
+<button onclick="submitQuiz()">Submit</button>
+</div>
+
+
+<!-- RESULT PAGE -->
+<div class="container hide" id="resultPage">
+<h2>Final Result</h2>
+<div id="finalResult"></div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

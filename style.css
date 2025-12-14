@@ -1,0 +1,83 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f0f0f0;
+}
+
+
+.container {
+width: 350px;
+margin: 60px auto;
+background: #fff;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+
+h2 { text-align: center; }
+
+
+input {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+border-radius: 5px;
+border: 1px solid #aaa;
+}
+
+
+button {
+width: 100%;
+padding: 12px;
+background: #007bff;
+border: none;
+color: white;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+}
+
+
+button:hover { background: #0056b3; }
+
+
+.hide { display: none; }
+
+
+.options label {
+display: block;
+padding: 8px;
+border: 1px solid #ccc;
+border-radius: 4px;
+margin: 5px 0;
+}
+
+
+.bottom-btns {
+display: flex;
+justify-content: space-between;
+margin-top: 20px;
+}
+
+
+.bottom-btns button { width: 48%; }
+
+
+.review-item {
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #ddd;
+border-radius: 6px;
+}
+
+
+.correct { color: green; }
+.wrong { color: red; }
+
+
+.error {
+color: red;
+text-align: center;
+font-size: 14px;
+}
